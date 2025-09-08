@@ -3,7 +3,7 @@
  * Plugin Name: WPBulk Installer
  * Plugin URI: https://github.com/mordenhost/WPBulk-installer
  * Description: Bulk install + presets langsung dari plugin-install.php dengan UI Neumorphism.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Mordenhost
  * Author URI: https://mordenhost.com
  * License: GPLv3 or later
@@ -11,7 +11,7 @@
  * Text Domain: wpbulk-installer
  * Domain Path: /languages
  * Requires at least: 6.4
- * Tested up to: 6.8
+ * Tested up to: 6.8.2
  * Requires PHP: 7.4
  * Network: true
  */
@@ -19,7 +19,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Plugin constants
-define( 'WPBULK_VERSION', '1.0.0' );
+define( 'WPBULK_VERSION', '1.0.1' );
 define( 'WPBULK_FILE', __FILE__ );
 define( 'WPBULK_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WPBULK_URL', plugin_dir_url( __FILE__ ) );

@@ -2,12 +2,12 @@
 Contributors: wpbulk
 Donate link: https://wpbulk.com/donate
 Tags: bulk install, plugin installer, preset, batch install, plugin management
-Requires at least: 5.0
-Tested up to: 6.4
+Requires at least: 6.4
+Tested up to: 6.8.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Stable tag: 1.0.1
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 Bulk install WordPress plugins with predefined presets. Save time by installing multiple plugins at once with beautiful Neumorphism UI.
 
@@ -134,6 +134,14 @@ There's no hard limit, but we recommend installing in batches of 10-20 plugins f
 8. **Dark Mode** - Elegant dark theme support
 
 == Changelog ==
+
+= 1.0.1 - 2025-09-08 =
+* Fixed: PHP parse error from invalid import and malformed echo in Install_Page_UI
+* Fixed: Fatal error on edit preset when data stored as string (normalize plugins/slugs/tags)
+* Improved: Hide actions for default presets; keep actions for custom presets only
+* UX: 2-column preset grid and icon sizing fixes; clearer plugin list in presets
+* UX: Textarea normalization to 1 slug per line on paste/blur
+* Docs: Updated Tested up to and license
 
 = 1.0.0 - 2024-01-15 =
 * **Initial Release**
