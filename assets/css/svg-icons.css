@@ -1,0 +1,106 @@
+/* SVG Icons Styles */
+.wpbulk-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    fill: currentColor;
+}
+
+.wpbulk-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Icon size variations */
+.wpbulk-icon.small {
+    width: 16px;
+    height: 16px;
+}
+
+.wpbulk-icon.medium {
+    width: 20px;
+    height: 20px;
+}
+
+.wpbulk-icon.large {
+    width: 24px;
+    height: 24px;
+}
+
+/* Icon colors */
+.wpbulk-icon.success {
+    color: #46b450;
+}
+
+.wpbulk-icon.warning {
+    color: #ffb900;
+}
+
+.wpbulk-icon.error {
+    color: #dc3232;
+}
+
+.wpbulk-icon.info {
+    color: #00a0d2;
+}
+
+/* Button icons */
+.button .wpbulk-icon {
+    margin-right: 5px;
+}
+
+.button .wpbulk-icon:only-child {
+    margin-right: 0;
+}
+
+/* Table icons */
+.wp-list-table .wpbulk-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Modal icons */
+.wpbulk-modal .wpbulk-icon {
+    margin-right: 8px;
+}
+
+/* Progress icons */
+.wpbulk-progress .wpbulk-icon {
+    animation: spin 1s linear infinite;
+}
+
+/* Loading animation for buttons */
+.wpbulk-loading .wpbulk-icon {
+    animation: wpbulk-spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes wpbulk-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Hide dashicons when SVG icons are present */
+.wpbulk-icon + .dashicons,
+.dashicons + .wpbulk-icon {
+    display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 782px) {
+    .wpbulk-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .wpbulk-icon.large {
+        width: 22px;
+        height: 22px;
+    }
+}

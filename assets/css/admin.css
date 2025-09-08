@@ -1,0 +1,2028 @@
+/**
+ * WPBulk Installer - Admin Styles
+ * Neumorphism Design Implementation
+ *
+ * @package WPBulk
+ */
+
+/* Root Variables */
+:root {
+    --wpbulk-primary: #0073aa;
+    --wpbulk-primary-dark: #005a87;
+    --wpbulk-secondary: #00a0d2;
+    --wpbulk-success: #46b450;
+    --wpbulk-warning: #ffb900;
+    --wpbulk-error: #dc3232;
+    --wpbulk-bg: #f1f1f1;
+    --wpbulk-surface: #ffffff;
+    --wpbulk-text: #23282d;
+    --wpbulk-text-light: #646970;
+    --wpbulk-border: #c3c4c7;
+    --wpbulk-shadow-light: rgba(255, 255, 255, 0.8);
+    --wpbulk-shadow-dark: rgba(0, 0, 0, 0.1);
+    --wpbulk-radius: 12px;
+    --wpbulk-spacing: 20px;
+}
+
+/* Container Styles */
+.wpbulk-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--wpbulk-spacing);
+}
+
+/* Settings Page Layout */
+.wpbulk-settings-wrap {
+    margin: 20px 0;
+}
+
+.wpbulk-settings-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wpbulk-settings-main {
+    flex: 1;
+    min-width: 0; /* Prevents flex item from overflowing */
+}
+
+.wpbulk-settings-sidebar {
+    width: 350px;
+    flex-shrink: 0;
+}
+
+/* Settings Sections */
+.wpbulk-settings-section {
+    background: var(--wpbulk-surface);
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        8px 8px 16px var(--wpbulk-shadow-dark),
+        -8px -8px 16px var(--wpbulk-shadow-light);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: none;
+}
+
+.wpbulk-settings-section h2 {
+    color: var(--wpbulk-text);
+    font-size: 1.4em;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--wpbulk-primary);
+    font-weight: 600;
+}
+
+/* Sidebar Cards */
+.wpbulk-preset-management,
+.wpbulk-cache-management,
+.wpbulk-help {
+    background: var(--wpbulk-surface);
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        8px 8px 16px var(--wpbulk-shadow-dark),
+        -8px -8px 16px var(--wpbulk-shadow-light);
+    padding: 20px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.wpbulk-preset-management h3,
+.wpbulk-cache-management h3,
+.wpbulk-help h3 {
+    color: var(--wpbulk-text);
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--wpbulk-border);
+    padding-bottom: 8px;
+}
+
+/* Preset Actions */
+.wpbulk-preset-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-preset-actions .button {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.wpbulk-preset-actions .button-primary {
+    background: var(--wpbulk-primary);
+    border-color: var(--wpbulk-primary);
+    box-shadow:
+        4px 4px 8px var(--wpbulk-shadow-dark),
+        -4px -4px 8px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-preset-actions .button-primary:hover {
+    background: var(--wpbulk-primary-dark);
+    transform: translateY(-1px);
+    box-shadow:
+        6px 6px 12px var(--wpbulk-shadow-dark),
+        -6px -6px 12px var(--wpbulk-shadow-light);
+}
+
+/* No Presets State */
+.wpbulk-no-presets {
+    text-align: center;
+    padding: 20px;
+    color: var(--wpbulk-text-light);
+}
+
+.wpbulk-no-presets p {
+    margin-bottom: 10px;
+}
+
+/* Help Links */
+.wpbulk-help ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wpbulk-help li {
+    margin-bottom: 8px;
+}
+
+.wpbulk-help a {
+    color: var(--wpbulk-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.wpbulk-help a:hover {
+    color: var(--wpbulk-primary-dark);
+    text-decoration: underline;
+}
+
+/* Cache Management Button */
+.wpbulk-clear-cache {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.wpbulk-clear-cache:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Manual Plugin Installation */
+.wpbulk-manual-install-form {
+    margin-top: 20px;
+}
+
+.wpbulk-form-group {
+    margin-bottom: 20px;
+}
+
+.wpbulk-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--wpbulk-text);
+    font-size: 14px;
+}
+
+.wpbulk-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--wpbulk-border);
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    background: var(--wpbulk-surface);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    resize: vertical;
+}
+
+.wpbulk-form-group textarea:focus {
+    outline: none;
+    border-color: var(--wpbulk-primary);
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+.wpbulk-manual-install-actions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.wpbulk-manual-install-actions .button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.wpbulk-manual-install-actions .button-primary {
+    background: var(--wpbulk-primary);
+    border-color: var(--wpbulk-primary);
+    box-shadow:
+        4px 4px 8px var(--wpbulk-shadow-dark),
+        -4px -4px 8px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-manual-install-actions .button-primary:hover {
+    background: var(--wpbulk-primary-dark);
+    transform: translateY(-1px);
+    box-shadow:
+        6px 6px 12px var(--wpbulk-shadow-dark),
+        -6px -6px 12px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-manual-install-actions .button:not(.button-primary) {
+    background: var(--wpbulk-surface);
+    border-color: var(--wpbulk-border);
+    color: var(--wpbulk-text);
+    box-shadow:
+        4px 4px 8px var(--wpbulk-shadow-dark),
+        -4px -4px 8px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-manual-install-actions .button:not(.button-primary):hover {
+    transform: translateY(-1px);
+    box-shadow:
+        6px 6px 12px var(--wpbulk-shadow-dark),
+        -6px -6px 12px var(--wpbulk-shadow-light);
+}
+
+/* Progress Bar */
+.wpbulk-progress-container {
+    margin: 20px 0;
+    padding: 15px;
+    background: var(--wpbulk-bg);
+    border-radius: 8px;
+    border: 1px solid var(--wpbulk-border);
+}
+
+.wpbulk-progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e1e1e1;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.wpbulk-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--wpbulk-primary), var(--wpbulk-secondary));
+    border-radius: 6px;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.wpbulk-progress-text {
+    text-align: center;
+    font-weight: 600;
+    color: var(--wpbulk-text);
+    font-size: 14px;
+}
+
+/* Install Results */
+.wpbulk-install-results {
+    margin-top: 20px;
+    padding: 15px;
+    background: var(--wpbulk-surface);
+    border-radius: 8px;
+    border: 1px solid var(--wpbulk-border);
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.wpbulk-install-results h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--wpbulk-text);
+    font-size: 16px;
+}
+
+.wpbulk-result-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.wpbulk-result-item:last-child {
+    border-bottom: none;
+}
+
+.wpbulk-result-status {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+
+.wpbulk-result-status.success {
+    background: var(--wpbulk-success);
+}
+
+.wpbulk-result-status.error {
+    background: var(--wpbulk-error);
+}
+
+.wpbulk-result-status.warning {
+    background: var(--wpbulk-warning);
+}
+
+.wpbulk-result-name {
+    flex: 1;
+    font-weight: 500;
+    color: var(--wpbulk-text);
+}
+
+.wpbulk-result-message {
+    font-size: 12px;
+    color: var(--wpbulk-text-light);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .wpbulk-settings-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .wpbulk-settings-sidebar {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .wpbulk-settings-wrap {
+        margin: 10px;
+    }
+
+    .wpbulk-settings-section,
+    .wpbulk-preset-management,
+    .wpbulk-cache-management,
+    .wpbulk-help {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .wpbulk-preset-actions {
+        gap: 8px;
+    }
+}
+
+/* Main wrapper for tabbed interface */
+.wpbulk-main-wrap {
+    /* background: #fff;
+    border: 1px solid #ccd0d4; */
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+/* Tab navigation */
+.wpbulk-nav-tabs {
+    border-bottom: 1px solid #ccd0d4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background: #f1f1f1;
+}
+
+.wpbulk-tab {
+    background: #f1f1f1;
+    border: 1px solid #ccd0d4;
+    border-bottom: none;
+    color: #0073aa;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    margin: 0 0 -1px 0;
+    padding: 12px 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.wpbulk-tab:hover {
+    background: #fff;
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.wpbulk-tab-active {
+    background: #fff !important;
+    border-bottom: 1px solid #fff;
+    color: #000 !important;
+    position: relative;
+    z-index: 1;
+}
+
+.wpbulk-tab svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+/* Tab content */
+.wpbulk-tab-content {
+    padding: 20px;
+    display: none;
+}
+
+.wpbulk-tab-content.active {
+    display: block;
+}
+
+/* Neumorphism Card Base */
+.wpbulk-card {
+    background: var(--wpbulk-surface);
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        8px 8px 16px var(--wpbulk-shadow-dark),
+        -8px -8px 16px var(--wpbulk-shadow-light);
+    padding: var(--wpbulk-spacing);
+    margin-bottom: var(--wpbulk-spacing);
+    border: none;
+}
+
+.wpbulk-card:hover {
+    box-shadow:
+        12px 12px 24px var(--wpbulk-shadow-dark),
+        -12px -12px 24px var(--wpbulk-shadow-light);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Section Styles */
+.wpbulk-section {
+    @extend .wpbulk-card;
+    margin-bottom: 30px;
+}
+.wpbulk-tab-content .wpbulk-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    color: var(--wpbulk-text);
+}
+.wpbulk-section h2 {
+    color: var(--wpbulk-text);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--wpbulk-primary);
+}
+
+.wpbulk-section h3 {
+    color: var(--wpbulk-text);
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* Preset Grid */
+.wpbulk-preset-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.wpbulk-preset-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.wpbulk-preset-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    border-color: #0073aa;
+}
+
+.wpbulk-preset-card.selected {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+/* Preset card header */
+.wpbulk-preset-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.wpbulk-preset-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #23282d;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.wpbulk-preset-badge {
+    background: #0073aa;
+    color: #fff;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.wpbulk-preset-badge.default {
+    background: #00a32a;
+}
+
+/* Preset description */
+.wpbulk-preset-description {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Preset meta info */
+.wpbulk-preset-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+.wpbulk-preset-plugin-count {
+    background: #f1f1f1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.wpbulk-preset-date {
+    font-style: italic;
+}
+
+/* Plugin list in preset card */
+.wpbulk-preset-plugins {
+    margin-bottom: 15px;
+}
+
+.wpbulk-preset-plugins-toggle {
+    background: none;
+    border: none;
+    color: #0073aa;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.wpbulk-preset-plugins-list {
+    display: none;
+    max-height: 120px;
+    overflow-y: auto;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding: 10px;
+    background: #fafafa;
+}
+
+.wpbulk-preset-plugins-list.show {
+    display: block;
+}
+
+.wpbulk-plugin-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #e1e1e1;
+    font-size: 12px;
+}
+
+.wpbulk-plugin-item:last-child {
+    border-bottom: none;
+}
+
+.wpbulk-plugin-name {
+    font-weight: 500;
+    color: #23282d;
+}
+
+.wpbulk-plugin-slug {
+    color: #666;
+    font-family: monospace;
+    background: #f1f1f1;
+    padding: 2px 4px;
+    border-radius: 2px;
+    font-size: 11px;
+}
+
+.wpbulk-plugin-version {
+    color: #0073aa;
+    font-size: 11px;
+}
+
+/* Preset actions */
+.wpbulk-preset-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.wpbulk-preset-actions .button {
+    font-size: 12px;
+    padding: 4px 8px;
+    height: auto;
+    line-height: 1.4;
+}
+
+.wpbulk-preset-actions .button-primary {
+    background: #0073aa;
+    border-color: #0073aa;
+}
+
+.wpbulk-preset-actions .button-secondary {
+    background: #f1f1f1;
+    border-color: #ccd0d4;
+    color: #0073aa;
+}
+
+.wpbulk-preset-actions .button-link-delete {
+    color: #d63638;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.wpbulk-preset-actions .button-link-delete:hover {
+    color: #d63638;
+    text-decoration: underline;
+}
+
+/* Manual Plugin Installation Explanation */
+.wpbulk-manual-explanation {
+    margin-bottom: 20px;
+}
+
+.wpbulk-info-box {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-info-box h3 {
+    color: #0073aa;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpbulk-info-box h3 .wpbulk-icon {
+    color: var(--wpbulk-primary);
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+}
+
+.wpbulk-info-box h4 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.wpbulk-info-box p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.wpbulk-info-box ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-info-box ol li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.wpbulk-examples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-example-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 13px;
+    flex-direction: column;
+}
+
+.wpbulk-example-item code {
+    background: #f1f1f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #000000;
+}
+
+.wpbulk-benefits ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.wpbulk-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.wpbulk-benefits li .wpbulk-icon {
+    color: var(--wpbulk-success);
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+.wpbulk-preset-card.selected {
+    border-color: var(--wpbulk-primary);
+    background: linear-gradient(135deg, var(--wpbulk-primary), var(--wpbulk-secondary));
+    color: white;
+}
+
+.wpbulk-preset-card h3 {
+    margin-top: 0;
+    color: var(--wpbulk-text);
+    font-size: 1.1em;
+}
+
+.wpbulk-preset-card.selected h3 {
+    color: white;
+}
+
+.wpbulk-preset-plugins {
+    margin: 15px 0;
+}
+
+.wpbulk-preset-plugins ul {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+}
+
+.wpbulk-preset-plugins li {
+    padding: 2px 0;
+    font-size: 0.9em;
+    color: var(--wpbulk-text-light);
+}
+
+.wpbulk-preset-card.selected .wpbulk-preset-plugins li {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Form Elements */
+.wpbulk-input-section {
+    margin-bottom: 20px;
+}
+
+.wpbulk-input-section label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--wpbulk-text);
+}
+
+.wpbulk-input-section textarea {
+    width: 100%;
+    border-radius: var(--wpbulk-radius);
+    border: 2px solid var(--wpbulk-border);
+    box-shadow:
+        inset 4px 4px 8px var(--wpbulk-shadow-dark),
+        inset -4px -4px 8px var(--wpbulk-shadow-light);
+    padding: 12px;
+    font-family: monospace;
+    font-size: 14px;
+    background: var(--wpbulk-surface);
+    transition: all 0.3s ease;
+}
+
+.wpbulk-input-section textarea:focus {
+    outline: none;
+    border-color: var(--wpbulk-primary);
+    box-shadow:
+        inset 2px 2px 4px var(--wpbulk-shadow-dark),
+        inset -2px -2px 4px var(--wpbulk-shadow-light),
+        0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+/* Button Styles */
+.wpbulk-button {
+    background: var(--wpbulk-surface);
+    border: none;
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        6px 6px 12px var(--wpbulk-shadow-dark),
+        -6px -6px 12px var(--wpbulk-shadow-light);
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--wpbulk-text);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.wpbulk-button:hover {
+    box-shadow:
+        4px 4px 8px var(--wpbulk-shadow-dark),
+        -4px -4px 8px var(--wpbulk-shadow-light);
+    transform: translateY(1px);
+}
+
+.wpbulk-button:active {
+    box-shadow:
+        inset 4px 4px 8px var(--wpbulk-shadow-dark),
+        inset -4px -4px 8px var(--wpbulk-shadow-light);
+    transform: translateY(2px);
+}
+
+.wpbulk-button.primary {
+    background: linear-gradient(135deg, var(--wpbulk-primary), var(--wpbulk-secondary));
+    color: white;
+}
+
+.wpbulk-button.success {
+    background: linear-gradient(135deg, var(--wpbulk-success), #5cbf60);
+    color: white;
+}
+
+.wpbulk-button.warning {
+    background: linear-gradient(135deg, var(--wpbulk-warning), #ffc107);
+    color: white;
+}
+
+.wpbulk-button.error {
+    background: linear-gradient(135deg, var(--wpbulk-error), #e74c3c);
+    color: white;
+}
+
+.wpbulk-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow:
+        2px 2px 4px var(--wpbulk-shadow-dark),
+        -2px -2px 4px var(--wpbulk-shadow-light);
+}
+
+/* WordPress Button Integration */
+.wpbulk-section .button,
+.wpbulk-section .button-primary,
+.wpbulk-section .button-secondary {
+    @extend .wpbulk-button;
+}
+
+.wpbulk-section .button-primary {
+    @extend .wpbulk-button.primary;
+}
+
+.wpbulk-use-preset {
+    @extend .wpbulk-button.primary;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Actions Section */
+.wpbulk-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.wpbulk-options {
+    margin: 15px 0;
+}
+
+.wpbulk-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.wpbulk-options input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 2px solid var(--wpbulk-border);
+    box-shadow:
+        inset 2px 2px 4px var(--wpbulk-shadow-dark),
+        inset -2px -2px 4px var(--wpbulk-shadow-light);
+}
+
+/* Progress Bar */
+.wpbulk-progress-bar {
+    width: 100%;
+    height: 20px;
+    background: var(--wpbulk-bg);
+    border-radius: 10px;
+    box-shadow:
+        inset 4px 4px 8px var(--wpbulk-shadow-dark),
+        inset -4px -4px 8px var(--wpbulk-shadow-light);
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#wpbulk-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--wpbulk-primary), var(--wpbulk-secondary));
+    border-radius: 10px;
+    transition: width 0.3s ease;
+    box-shadow:
+        2px 2px 4px rgba(0, 115, 170, 0.3);
+}
+
+#wpbulk-progress-text {
+    text-align: center;
+    font-weight: 600;
+    color: var(--wpbulk-text);
+    margin-bottom: 10px;
+}
+
+#wpbulk-progress-log {
+    background: var(--wpbulk-bg);
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        inset 2px 2px 4px var(--wpbulk-shadow-dark),
+        inset -2px -2px 4px var(--wpbulk-shadow-light);
+    padding: 15px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Validation Results */
+#wpbulk-validation-results {
+    margin-top: 20px;
+}
+
+.wpbulk-validation-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background: var(--wpbulk-surface);
+    box-shadow:
+        2px 2px 4px var(--wpbulk-shadow-dark),
+        -2px -2px 4px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-validation-item.valid {
+    border-left: 4px solid var(--wpbulk-success);
+}
+
+.wpbulk-validation-item.invalid {
+    border-left: 4px solid var(--wpbulk-error);
+}
+
+.wpbulk-validation-item.installed {
+    border-left: 4px solid var(--wpbulk-warning);
+}
+
+.wpbulk-validation-item.not_found {
+    border-left: 4px solid var(--wpbulk-error);
+}
+
+.wpbulk-validation-icon {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.wpbulk-validation-icon.valid::before {
+    content: "✓";
+    color: var(--wpbulk-success);
+}
+
+.wpbulk-validation-icon.invalid::before {
+    content: "✗";
+    color: var(--wpbulk-error);
+}
+
+.wpbulk-validation-icon.installed::before {
+    content: "⚠";
+    color: var(--wpbulk-warning);
+}
+
+.wpbulk-validation-icon.not_found::before {
+    content: "?";
+    color: var(--wpbulk-error);
+}
+
+/* Results Section */
+#wpbulk-results {
+    margin-top: 20px;
+}
+
+.wpbulk-result-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-result-stat {
+    text-align: center;
+    padding: 15px;
+    background: var(--wpbulk-surface);
+    border-radius: var(--wpbulk-radius);
+    box-shadow:
+        4px 4px 8px var(--wpbulk-shadow-dark),
+        -4px -4px 8px var(--wpbulk-shadow-light);
+}
+
+.wpbulk-result-stat .number {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--wpbulk-primary);
+}
+
+.wpbulk-result-stat .label {
+    font-size: 0.9em;
+    color: var(--wpbulk-text-light);
+    margin-top: 5px;
+}
+
+/* Loading States */
+.wpbulk-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: var(--wpbulk-text-light);
+}
+
+.wpbulk-loading::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--wpbulk-border);
+    border-top: 2px solid var(--wpbulk-primary);
+    border-radius: 50%;
+    animation: wpbulk-spin 1s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes wpbulk-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Modal Styles */
+.wpbulk-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(2px);
+}
+
+.wpbulk-modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wpbulk-modal-header {
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+}
+
+.wpbulk-modal-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.wpbulk-modal-close {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.wpbulk-modal-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.wpbulk-modal-body {
+    padding: 25px;
+}
+
+.wpbulk-modal-form .wpbulk-form-group {
+    margin-bottom: 20px;
+}
+
+.wpbulk-modal-form .wpbulk-form-group:last-child {
+    margin-bottom: 0;
+}
+
+.wpbulk-modal-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.wpbulk-modal-form input[type="text"],
+.wpbulk-modal-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.wpbulk-modal-form input[type="text"]:focus,
+.wpbulk-modal-form textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.wpbulk-modal-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.wpbulk-modal-footer {
+    padding: 20px 25px;
+    background-color: #f8f9fa;
+    border-radius: 0 0 8px 8px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.wpbulk-modal-footer .wpbulk-button {
+    margin: 0;
+    min-width: 100px;
+}
+
+.wpbulk-modal-footer .wpbulk-button-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.wpbulk-modal-footer .wpbulk-button-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+/* Form helper text */
+.wpbulk-form-help {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Notification System */
+.wpbulk-notification {
+    position: fixed;
+    top: 32px;
+    right: 20px;
+    z-index: 9999;
+    min-width: 300px;
+    max-width: 500px;
+    padding: 15px 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 14px;
+    line-height: 1.4;
+    animation: slideInRight 0.3s ease-out;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.wpbulk-notification:hover {
+    opacity: 0.9;
+}
+
+.wpbulk-notification.success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.wpbulk-notification.error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.wpbulk-notification.warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+}
+
+.wpbulk-notification.info {
+    background-color: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+.wpbulk-notification.slide-out {
+    animation: slideOutRight 0.3s ease-in;
+}
+
+/* WordPress admin notice styles */
+.wpbulk-notice {
+    background: #fff;
+    border-left: 4px solid #00a0d2;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.1);
+    margin: 5px 15px 2px;
+    padding: 1px 12px;
+}
+
+.wpbulk-notice.notice-success {
+    border-left-color: #46b450;
+}
+
+.wpbulk-notice.notice-warning {
+    border-left-color: #ffb900;
+}
+
+.wpbulk-notice.notice-error {
+    border-left-color: #dc3232;
+}
+
+.wpbulk-notice.notice-info {
+    border-left-color: #00a0d2;
+}
+
+.wpbulk-notice p {
+    margin: 0.5em 0;
+    padding: 2px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.wpbulk-notice.is-dismissible {
+    padding-right: 38px;
+    position: relative;
+}
+
+.wpbulk-notice .notice-dismiss {
+    background: none;
+    border: none;
+    color: #72777c;
+    cursor: pointer;
+    display: block;
+    float: right;
+    font-size: 13px;
+    line-height: 1.23076923;
+    margin: 0;
+    padding: 9px;
+    position: absolute;
+    right: 1px;
+    text-align: center;
+    text-decoration: none;
+    top: 0;
+    width: 36px;
+    height: 36px;
+}
+
+.wpbulk-notice .notice-dismiss:hover,
+.wpbulk-notice .notice-dismiss:active {
+    color: #c00;
+}
+
+.wpbulk-notice .notice-dismiss:focus {
+    box-shadow: 0 0 0 1px #5b9dd9, 0 0 2px 1px rgba(30, 140, 190, 0.8);
+    color: #124964;
+    outline: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .wpbulk-container {
+        padding: 10px;
+    }
+
+    .wpbulk-preset-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wpbulk-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .wpbulk-actions .button {
+        margin-bottom: 10px;
+    }
+
+    .wpbulk-result-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .wpbulk-modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+
+    .wpbulk-modal-header,
+    .wpbulk-modal-body,
+    .wpbulk-modal-footer {
+        padding: 15px 20px;
+    }
+
+    .wpbulk-modal-footer {
+        flex-direction: column;
+    }
+
+    .wpbulk-modal-footer .wpbulk-button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .wpbulk-modal-footer .wpbulk-button:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Dark Mode Support */
+
+/* Accessibility */
+.wpbulk-button:focus,
+.wpbulk-preset-card:focus,
+.wpbulk-input-section textarea:focus {
+    outline: 2px solid var(--wpbulk-primary);
+    outline-offset: 2px;
+}
+
+/* Screen Reader Only */
+.wpbulk-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Preset List Styles */
+.wpbulk-preset-list-container {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.wpbulk-preset-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.wpbulk-preset-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.wpbulk-preset-name {
+    margin: 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpbulk-preset-badge {
+    font-size: 11px;
+    font-weight: normal;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+.wpbulk-preset-default {
+    background: #00a32a;
+    color: #fff;
+}
+
+.wpbulk-preset-actions {
+    display: flex;
+    gap: 5px;
+}
+
+/* Ensure small SVG icons inside buttons are not oversized */
+.wpbulk-preset-actions .button svg,
+.wpbulk-preset-actions-bottom .button svg,
+.wpbulk-preset-name svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Responsive: single column on narrow screens */
+@media (max-width: 900px) {
+    .wpbulk-preset-list-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.wpbulk-preset-description {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.wpbulk-preset-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.wpbulk-preset-meta > div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.wpbulk-plugin-count {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.wpbulk-preset-tags {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.wpbulk-preset-tag {
+    background: #e1f5fe;
+    color: #0277bd;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.wpbulk-preset-plugins-list {
+    margin-bottom: 15px;
+}
+
+.wpbulk-preset-plugins-list details {
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 8px;
+}
+
+.wpbulk-preset-plugins-list summary {
+    cursor: pointer;
+    font-weight: 500;
+    padding: 5px 0;
+}
+
+.wpbulk-plugin-list {
+    margin-top: 10px;
+}
+
+.wpbulk-plugin-list ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.wpbulk-plugin-list li {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.wpbulk-preset-actions-bottom {
+    display: flex;
+    gap: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f1;
+}
+
+@media (max-width: 768px) {
+    .wpbulk-preset-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .wpbulk-preset-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .wpbulk-preset-actions-bottom {
+        flex-direction: column;
+    }
+}
+
+/* Progress Modal Styles */
+.wpbulk-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #0073aa;
+    border-radius: 50%;
+    animation: wpbulk-spin 1s linear infinite;
+}
+
+@keyframes wpbulk-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.wpbulk-progress-fill {
+    transition: width 0.3s ease-in-out;
+}
+
+.wpbulk-log-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #0073aa;
+    font-size: 13px;
+}
+
+.wpbulk-log-toggle:hover {
+    color: #005a87;
+}
+
+.wpbulk-log-toggle[aria-expanded="true"] .wpbulk-icon {
+    transform: rotate(180deg);
+}
+
+.wpbulk-plugin-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+    background: #f8f9fa;
+}
+
+.wpbulk-plugin-status.success {
+    background: #d1eddb;
+    border-left: 4px solid #46b450;
+}
+
+.wpbulk-plugin-status.error {
+    background: #f8d7da;
+    border-left: 4px solid #dc3232;
+}
+
+.wpbulk-plugin-status.skipped {
+    background: #fff3cd;
+    border-left: 4px solid #ffb900;
+}
+
+.wpbulk-plugin-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpbulk-plugin-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.wpbulk-plugin-slug {
+    font-size: 12px;
+    color: #666;
+}
+
+.wpbulk-status-badge {
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    background: #e1e1e1;
+    color: #333;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.wpbulk-plugin-status.success .wpbulk-status-badge {
+    background: #46b450;
+    color: white;
+}
+
+.wpbulk-plugin-status.error .wpbulk-status-badge {
+    background: #dc3232;
+    color: white;
+}
+
+.wpbulk-plugin-status.skipped .wpbulk-status-badge {
+    background: #ffb900;
+    color: white;
+}
+
+/* Installation Results Styles */
+.wpbulk-results-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.wpbulk-results-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.wpbulk-results-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 30px;
+}
+
+.wpbulk-results-icon.wpbulk-success {
+    background: #d1eddb;
+    color: #46b450;
+}
+
+.wpbulk-results-icon.wpbulk-partial {
+    background: #fff3cd;
+    color: #ffb900;
+}
+
+.wpbulk-results-icon.wpbulk-error {
+    background: #f8d7da;
+    color: #dc3232;
+}
+
+.wpbulk-summary-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.wpbulk-stat-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.wpbulk-stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.wpbulk-stat-success .wpbulk-stat-number {
+    color: #46b450;
+}
+
+.wpbulk-stat-error .wpbulk-stat-number {
+    color: #dc3232;
+}
+
+.wpbulk-stat-skipped .wpbulk-stat-number {
+    color: #ffb900;
+}
+
+.wpbulk-success-rate {
+    margin-top: 20px;
+}
+
+.wpbulk-success-rate-bar {
+    height: 8px;
+    background: #e1e1e1;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.wpbulk-success-rate-fill {
+    height: 100%;
+    transition: width 0.5s ease;
+}
+
+.wpbulk-success-high {
+    background: #46b450;
+}
+
+.wpbulk-success-medium {
+    background: #ffb900;
+}
+
+.wpbulk-success-low {
+    background: #dc3232;
+}
+
+.wpbulk-filter-tabs {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.wpbulk-filter-tab {
+    background: #f1f1f1;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.wpbulk-filter-tab:hover,
+.wpbulk-filter-tab.active {
+    background: #0073aa;
+    color: white;
+    border-color: #0073aa;
+}
+
+.wpbulk-plugin-results {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.wpbulk-plugin-result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.wpbulk-plugin-result:last-child {
+    border-bottom: none;
+}
+
+.wpbulk-plugin-icon {
+    font-size: 20px;
+}
+
+.wpbulk-plugin-success .wpbulk-plugin-icon {
+    color: #46b450;
+}
+
+.wpbulk-plugin-error .wpbulk-plugin-icon {
+    color: #dc3232;
+}
+
+.wpbulk-plugin-skipped .wpbulk-plugin-icon {
+    color: #ffb900;
+}
+
+.wpbulk-plugin-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.wpbulk-plugin-version {
+    font-size: 12px;
+    color: #666;
+    font-weight: normal;
+    margin-left: 8px;
+}
+
+.wpbulk-plugin-slug {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 4px;
+}
+
+.wpbulk-plugin-message {
+    font-size: 13px;
+    color: #666;
+}
+
+.wpbulk-status-success {
+    background: #46b450;
+    color: white;
+}
+
+.wpbulk-status-error {
+    background: #dc3232;
+    color: white;
+}
+
+.wpbulk-status-skipped {
+    background: #ffb900;
+    color: white;
+}
+
+.wpbulk-activation-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    background: #0073aa;
+    color: white;
+    border-radius: 2px;
+    text-transform: uppercase;
+}
+
+.wpbulk-results-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.wpbulk-results-actions .button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Responsive design for results */
+@media (max-width: 768px) {
+    .wpbulk-summary-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wpbulk-plugin-result {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .wpbulk-plugin-status {
+        align-items: flex-start;
+        flex-direction: row;
+    }
+
+    .wpbulk-results-actions {
+        flex-direction: column;
+    }
+
+    .wpbulk-filter-tabs {
+        flex-wrap: wrap;
+    }
+}
+
+/* Utility Classes */
+.wpbulk-hidden {
+    display: none !important;
+}
+
+.wpbulk-section {
+    margin-bottom: 20px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .wpbulk-card,
+    .wpbulk-preset-card,
+    .wpbulk-button {
+        border: 2px solid var(--wpbulk-text);
+    }
+
+    .wpbulk-progress-bar {
+        border: 2px solid var(--wpbulk-text);
+    }
+}
